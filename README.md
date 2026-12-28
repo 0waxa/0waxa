@@ -1,6 +1,6 @@
 <div align="center">
 
-# Zhu Mingyu
+# My_12
 
 工科大学生 · AI Agent 玩家
 
