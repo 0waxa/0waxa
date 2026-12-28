@@ -12,7 +12,11 @@
 
 <div align="center">
 
-![Contribution Graph](https://ghchart.rshah.org/0waxa)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0waxa/0waxa/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0waxa/0waxa/output/snake.svg">
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/0waxa/0waxa/output/snake.svg">
+</picture>
 
 </div>
 
