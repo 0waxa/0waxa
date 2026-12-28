@@ -2,7 +2,6 @@
 
 # 👋 Hi, I'm Zhu Mingyu
 
-### 🎓 浙江广厦建设职业技术大学 · 机械电子工程技术
 ### 🤖 AI 科技爱好者 | Agent 驯兽师 | 自动化玩家
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+with+AI+Agents;Automating+Everything;DeepSeek+%7C+Muse+%7C+LLM+APIs;Code+Less%2C+Ship+More)
@@ -11,7 +10,7 @@
 
 ## 🚀 About Me
 
-- 🎓 机械电子工程技术在读，左手机械图纸，右手 AI Agent
+- 🎓 工科在读，左手机械图纸，右手 AI Agent
 - 🤖 正在玩转 Muse / DeepSeek Harness 等 AI 助手，搞自动化工作流
 - 🌐 喜欢折腾 Cloudflare Workers、免费 API、订阅节点
 - 💪 三分化健身中：卧推 · 辅助引体 · 练3休1
